@@ -47,10 +47,10 @@ public class Main {
 
                         switch (opc){
                             case 1:
-                                System.out.println(fa+ " son "+fa.Parse(c));
+                                System.out.println(fa+ " son "+c.Parse(fa));
                                 break;
                             case 2:
-                                System.out.println(fa+ " son "+fa.Parse(k));
+                                System.out.println(fa+ " son "+k.Parse(fa));
                                 break;
                         }
                         break;
@@ -66,10 +66,10 @@ public class Main {
 
                         switch (opc){
                             case 1:
-                                System.out.println(ce+ " son "+ce.Parse(f));
+                                System.out.println(ce+ " son "+f.Parse(ce));
                                 break;
                             case 2:
-                                System.out.println(ce+ " son "+ce.Parse(k));
+                                System.out.println(ce+ " son "+k.Parse(ce));
                                 break;
                         }
                         break;
@@ -85,10 +85,10 @@ public class Main {
 
                         switch (opc){
                             case 1:
-                                System.out.println(ke+ " son "+ke.Parse(c));
+                                System.out.println(ke+ " son "+c.Parse(ke));
                                 break;
                             case 2:
-                                System.out.println(ke+ " son "+ke.Parse(f));
+                                System.out.println(ke+ " son "+f.Parse(ke));
                                 break;
                         }
                         break;

@@ -13,13 +13,13 @@ public class Kelvin extends Grado{
         return getTemeperatura() + "" + getSimbolo() + getNombre() ;
     }
 
-    public Fahrenheit Parse(Fahrenheit f){
-        float t = ((this.getTemeperatura() - 273.15f) * (9f/5f) + 32);
-        return new Fahrenheit(t);
+    public Kelvin Parse(Fahrenheit f){
+        float t = (float) ((f.getTemeperatura() - 32)*(5f/9f) + 273.15);
+        return new Kelvin(t);
     }
 
-    public Celsius Parse(Celsius c){
-        float t = (this.getTemeperatura() - 273.15f);
-        return  new Celsius(t);
+    public Kelvin Parse(Celsius c){
+        float t = (c.getTemeperatura() + 273.15f);
+        return  new Kelvin(t);
     }
 }

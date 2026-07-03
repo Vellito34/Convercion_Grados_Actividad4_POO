@@ -30,13 +30,13 @@ public class Fahrenheit extends Grado{
         return r;
     }
 
-    public Celsius Parse(Celsius c){
-        float t = (this.getTemeperatura() - 32) * (5f/9f);
-        return new Celsius(t);
+    public Fahrenheit Parse(Celsius c){
+        float t = (c.getTemeperatura() * (9f/5f) + 32);
+        return new Fahrenheit(t);
     }
 
-    public Kelvin Parse(Kelvin k){
-        float t = (float) ((this.getTemeperatura() - 32)*(5f/9f) + 273.15);
-        return new Kelvin(t);
+    public Fahrenheit Parse(Kelvin k){
+        float t = ((k.getTemeperatura() - 273.15f) * (9f/5f) + 32);
+        return new Fahrenheit(t);
     }
 }
